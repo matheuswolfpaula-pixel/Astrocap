@@ -72,6 +72,84 @@ O executavel otimizado sera gerado em `target/release/astrocap`.
 
 ---
 
+<p align="center">
+  <img src="assets/astrocap-logo.png" alt="ASTROCAP Logo" width="420">
+</p>
+
+<h1 align="center">ASTROCAP</h1>
+
+<p align="center">
+  <strong>Native Linux application built for planetary, lunar, and solar astrophotography, plus optical collimation.</strong><br>
+  Written in Rust for high performance, low latency, and reliable field use.
+</p>
+
+<p align="center">
+  <img alt="Platform" src="https://img.shields.io/badge/Linux-Ubuntu%20%2F%20Debian-orange">
+  <img alt="Language" src="https://img.shields.io/badge/Rust-Native-black">
+  <img alt="Localization" src="https://img.shields.io/badge/Languages-EN%20%7C%20PT--BR%20%7C%20JA-blue">
+</p>
+
+---
+
+## Key Features
+
+### Cameras & Hardware
+- **Native V4L2:** Support for USB planetary cameras (validated on SVBONY SV105C).
+- **DSLR:** Integration via `libgphoto2`.
+- **INDI:** Control for mounts, motorized focusers, and filter wheels.
+- **Vendor SDKs:** Dynamic loading of Linux shared libraries (`.so`), such as SVBONY and QHY, with safe memory handling.
+
+### High-Speed Capture
+- Recording in **`.SER`**, **`.AVI`**, and **`.FITS`**.
+- Automatic **WinJUPOS**-compatible file naming.
+- **ROI / CutOut**, **Auto-Align**, and **Surface Feature Tracking**.
+- Real-time calibration with **Master Dark** and **Master Flat**.
+- **Autorun**, capture **Sequencer**, and **Folder Monitor**.
+
+### Live Assistants & Processing
+- **Focus Assist:** Contrast, FWHM, and Bahtinov Mask measurement.
+- **Real-Time Seeing Monitor**.
+- **Planetary Live Stacking** with **Wavelets** adjustment.
+- **ADC Assistant** (Atmospheric Dispersion Corrector).
+- **Guided Polar Alignment**.
+- **Solar & Lunar Mosaic**.
+- **Optical Collimation Assistant** for Newtonian, Maksutov, and SCT telescopes.
+
+### UI, Usability & Plugins
+- **Night Vision:** 4 theme modes (including Red, Amber, and Purple) that preserve true colors in the camera preview.
+- **Dual-Monitor Mode:** Detachable camera preview window.
+- **Multilingual:** Full localization in **English (EN)**, **Portuguese (PT-BR)**, and **Japanese (JA)**.
+- **Community Plugin System:** Support for custom themes, overlays, profiles, and post-capture hooks in `~/.config/astrocap/plugins/`.
+
+---
+
+## Installation (Ubuntu / Debian)
+
+1. Go to the **[Releases](../../releases)** tab of this repository and download `astrocap_1.0.0_amd64.deb`.
+2. Install via terminal (dependencies are resolved automatically):
+
+    sudo apt install ./astrocap_1.0.0_amd64.deb
+
+3. Launch **ASTROCAP** from your system application menu or by running `astrocap` in the terminal.
+
+---
+
+## Building from Source
+
+Make sure **Rust/Cargo** and the required build libraries are installed on Ubuntu/Debian:
+
+    sudo apt update
+    sudo apt install -y build-essential pkg-config libusb-1.0-0 v4l-utils libgphoto2-dev
+    cargo build --release
+
+The optimized binary will be generated at `target/release/astrocap`.
+
+---
+
+## Credits
+
+Vibecoded by **Matheus de Paula Wolf** to encourage and strengthen the open-source astronomy community on Linux.
+
 ## Creditos
 
 Software desenvolvido via *vibecoding* por **Matheus de Paula Wolf**, criado para estimular e fortalecer a comunidade de astronomia open source no Linux.
