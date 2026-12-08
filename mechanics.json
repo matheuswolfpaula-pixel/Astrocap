@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "overexposed_clipping_threshold",
+      "group": "histogram",
+      "value": 0.99,
+      "unit": "fraction",
+      "source": "SharpCap.StarDetector.dll MaskOverexposed 0x1814E6900"
+    },
+    {
+      "name": "u16_to_u8_scale_factor",
+      "group": "image_processing",
+      "value": 0.00390625,
+      "source": "SharpCap.StarDetector.dll ContrastFocusScore 0x1814DA770 / Centroid 0x1814DB1B0"
+    },
+    {
+      "name": "gamma_lut_epsilon_floor",
+      "group": "image_processing",
+      "value": 0.000015,
+      "source": "SharpCap.StarDetector.dll ApplyGamma 0x1814E5BC0"
+    },
+    {
+      "name": "fwhm_radial_multiplier",
+      "group": "focus_assist",
+      "value": 2.0,
+      "source": "SharpCap.StarDetector.dll NewDetectStars 0x1814EB990"
+    },
+    {
+      "name": "star_detect_epsilon",
+      "group": "focus_assist",
+      "value": 0.000001,
+      "source": "SharpCap.StarDetector.dll NewDetectStars 0x1814EB990"
+    },
+    {
+      "name": "min_exposure_ms",
+      "group": "camera_controls",
+      "value": 0.001,
+      "unit": "ms",
+      "source": "SharpCap.Cameras.QHY.dll ExposureFeature::.ctor 0x06000097 (rva 0x00333C)"
+    },
+    {
+      "name": "max_exposure_ms",
+      "group": "camera_controls",
+      "value": 600000.0,
+      "unit": "ms",
+      "source": "SharpCap.Cameras.QHY.dll ExposureFeature::.ctor 0x06000097 (rva 0x00333C)"
+    },
+    {
+      "name": "exposure_slider_curve_exponent",
+      "group": "camera_controls",
+      "value": 0.36,
+      "source": "SharpCap.Cameras.QHY.dll ExposureFeature::.ctor 0x06000097 (rva 0x00333C)"
+    },
+    {
+      "name": "exposure_scale_us_per_ms",
+      "group": "camera_controls",
+      "value": 1000,
+      "unit": "us/ms",
+      "source": "SharpCap.Cameras.QHY.dll ExposureFeature::GetScaleFactor 0x06000098 (rva 0x0033CF)"
+    },
+    {
+      "name": "short_long_exposure_boundary_s",
+      "group": "camera_controls",
+      "value": 1.0,
+      "unit": "s",
+      "source": "SharpCap.Cameras.ASI.dll StartExposure 0x06000032 (rva 0x004210)"
+    },
+    {
+      "name": "roi_width_alignment",
+      "group": "sensor",
+      "value": 8,
+      "unit": "px",
+      "source": "SharpCap.Cameras.ASI.dll GetUnbinnedWidthMultiple 0x0600005C (rva 0x004C00)"
+    },
+    {
+      "name": "roi_height_alignment",
+      "group": "sensor",
+      "value": 2,
+      "unit": "px",
+      "source": "SharpCap.Cameras.ASI.dll GetUnbinnedHeightMultiple 0x0600005D (rva 0x004C7C)"
+    },
+    {
+      "name": "planetary_default_exposure_ms",
+      "group": "camera_controls",
+      "value": 15.0,
+      "unit": "ms",
+      "source": "DefaultCaptureProfiles/Planetary High Speed Settings(SVBONY SV305C).ini"
+    },
+    {
+      "name": "planetary_default_gain",
+      "group": "camera_controls",
+      "value": 60,
+      "source": "DefaultCaptureProfiles/Planetary High Speed Settings(SVBONY SV305C).ini"
+    },
+    {
+      "name": "planetary_default_colour_space",
+      "group": "sensor",
+      "value": "RAW8",
+      "source": "DefaultCaptureProfiles/Planetary High Speed Settings(SVBONY SV305C).ini"
+    },
+    {
+      "name": "apply_exposure_8bit_clamp",
+      "group": "simulator",
+      "value": 255.0,
+      "source": "SharpCap.Cameras.Fake.dll ApplyExposure8 0x06000018 (rva 0x00325C)"
+    },
+    {
+      "name": "apply_exposure_16bit_clamp",
+      "group": "simulator",
+      "value": 65535.0,
+      "source": "SharpCap.Cameras.Fake.dll ApplyExposure16 0x06000019 (rva 0x003298)"
+    },
+    {
+      "name": "ser_header_bytes",
+      "group": "capture_formats",
+      "value": 178,
+      "unit": "bytes",
+      "source": "SER v3 specification"
+    },
+    {
+      "name": "fits_block_bytes",
+      "group": "capture_formats",
+      "value": 2880,
+      "unit": "bytes",
+      "source": "FITS standard / CSharpFITS.dll"
+    },
+    {
+      "name": "ideal_planetary_histogram_min_pct",
+      "group": "histogram",
+      "value": 50.0,
+      "unit": "%",
+      "source": "User specification"
+    },
+    {
+      "name": "ideal_planetary_histogram_max_pct",
+      "group": "histogram",
+      "value": 75.0,
+      "unit": "%",
+      "source": "User specification"
+    },
+    {
+      "name": "ring_buffer_default_mb",
+      "group": "capture_engine",
+      "value": 256,
+      "unit": "MB",
+      "estimated": true
+    },
+    {
+      "name": "star_detection_sigma",
+      "group": "focus_assist",
+      "value": 4.0,
+      "estimated": true
+    },
+    {
+      "name": "indi_default_port",
+      "group": "hardware_backends",
+      "value": 7624,
+      "source": "INDI protocol standard"
+    },
+    {
+      "name": "distributed_camera_readout_timeout_ms",
+      "group": "hardware_backends",
+      "value": 10000,
+      "unit": "ms",
+      "source": "SharpCap.Cameras.ASCOMCamera.dll GrabFrame 0x060001F8 (rva 0x005AE0)"
+    },
+    {
+      "name": "uvc_exposure_base",
+      "group": "hardware_backends",
+      "value": 2.0,
+      "source": "SharpCap.Cameras.NewDirectShow.dll get_ExposureMs 0x060000AA (rva 0x003C8B)"
+    }
+  ]
+}

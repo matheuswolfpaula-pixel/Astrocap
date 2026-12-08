@@ -1,0 +1,7 @@
+/target/
+/pkg/
+/shots/
+*.deb
+*.ser
+*.fits
+*.avi
